@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Experiência - PHP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/7a95873148.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <p class="tituloHeader">Minha Experiência - PHP</p>
+    </header>
+
+
+        <main>
+            <div class="conteudoPesquisas">
+                <button class="botaoConteudo" onclick="abrirPesquisa()">
+                    <i class="fa-regular fa-folder-open"></i>
+                    <p>pastaPesquisas</p>
+                </button>
+
+                <div class="pesquisas" id="pesquisa">
+                    <p class="tituloPesquisa">Pesquisa para avaliar o conhecimento sobre PHP, XAMPP e conexão com Banco
+                        de
+                        Dados</p>
+                    <p class="texto">Feito por Gustavo Donadei Manfredini</p>
+
+                    <p class="subtituloPesquisa">Conhecimentos sobre XAMPP</p>
+                    <p class="subtituloPesquisa">O que é XAMPP e para que serve?</p>
+                    <p class="texto">
+                        O XAMPP é um pacote de softwares que permite criar um servidor local no próprio computador.
+                        Seu nome representa: Cross-platform (multiplataforma), Apache, MariaDB, PHP e Perl.
+                        Sua principal função é possibilitar que desenvolvedores criem e testem aplicações web
+                        localmente antes de disponibilizá-las na internet.
+                    </p>
+
+                    <p class="subtituloPesquisa">Componentes e funcionamento</p>
+                    <p class="texto">
+                        O XAMPP agrupa ferramentas essenciais para o funcionamento de um servidor web. O Apache atua
+                        como servidor, o MariaDB gerencia o banco de dados, e o PHP interpreta os scripts.
+                        Dessa forma, ele simula um ambiente real de hospedagem diretamente na máquina do desenvolvedor.
+                    </p>
+
+                    <p class="subtituloPesquisa">Como configurar e utilizar</p>
+                    <p class="texto">
+                        Para utilizar o XAMPP, normalmente é necessário baixar o instalador no site oficial Apache
+                        Friends.
+                        Após a instalação, basta iniciar os serviços Apache e MySQL através do painel de controle do
+                        programa.
+                        Os arquivos do projeto devem ser armazenados na pasta htdocs, e o acesso ao sistema pode ser
+                        feito
+                        pelo navegador utilizando o endereço localhost/nome-do-projeto.
+                    </p>
+
+                    <p class="subtituloPesquisa">Conexão com Banco de Dados MySQL</p>
+
+                    <p class="subtituloPesquisa">Estrutura de tabelas</p>
+                    <p class="texto">
+                        Dentro de um banco de dados MySQL, as tabelas são responsáveis por armazenar as informações.
+                        Elas são organizadas em linhas, que representam os registros, e colunas, que definem os
+                        atributos.
+                        Sem as tabelas, o banco de dados não teria utilidade prática, pois é nelas que os dados são
+                        estruturados de forma lógica.
+                    </p>
+
+                    <p class="subtituloPesquisa">Tipos de dados mais utilizados</p>
+                    <p class="texto">
+                        Ao criar tabelas, é necessário definir os tipos de dados das colunas. Alguns exemplos comuns
+                        incluem:
+                        INT para números inteiros, VARCHAR para textos curtos como nomes e e-mails, TEXT para conteúdos
+                        maiores,
+                        DATE e DATETIME para datas e horários, além de DECIMAL, que é ideal para valores financeiros.
+                    </p>
+
+                    <p class="subtituloPesquisa">Chave primária</p>
+                    <p class="texto">
+                        A chave primária é um campo essencial em qualquer tabela, pois funciona como um identificador
+                        único
+                        para cada registro. Assim como um CPF identifica uma pessoa, a chave primária garante que não
+                        existam
+                        dados duplicados, facilitando buscas e relacionamentos entre tabelas.
+                    </p>
+
+                    <p class="subtituloPesquisa">Conectando PHP ao MySQL</p>
+                    <p class="texto">
+                        A maneira mais recomendada atualmente para realizar a conexão entre PHP e MySQL é por meio do
+                        PDO
+                        (PHP Data Objects).
+                        Esse recurso oferece mais segurança e flexibilidade, além de permitir o uso de diferentes bancos
+                        de
+                        dados
+                        com a mesma estrutura de código.
+                    </p>
+
+                    <p class="subtituloPesquisa">Execução de comandos SQL</p>
+                    <p class="texto">
+                        Para manipular informações no banco de dados, utilizamos as operações conhecidas como CRUD.
+                        O comando INSERT serve para adicionar novos dados, enquanto o SELECT é utilizado para realizar
+                        consultas.
+                        Já o UPDATE permite alterar registros existentes, e o DELETE remove informações do banco.
+                        Em aplicações PHP, é altamente recomendado utilizar Prepared Statements (consultas preparadas),
+                        pois elas ajudam a evitar falhas de segurança, como ataques de SQL Injection, protegendo o
+                        sistema
+                        contra manipulações indevidas.
+                    </p>
+
+                    <p class="subtituloPesquisa">Conclusão e Experiência Pessoal</p>
+
+                    <p class="subtituloPesquisa">Desafios encontrados</p>
+                    <p class="texto">
+                        No início do aprendizado em PHP, enfrentei algumas dificuldades, principalmente por ser uma
+                        linguagem mais complexa.
+                        Com o tempo e a prática, consegui compreender melhor a lógica de programação e consegui melhorar
+                        nisso.
+                        Em relação ao XAMPP, tive pouca dificuldade no uso por ser um software bem intuitivo.
+                        O único problema que encontrei foi em algumas situações em que o servidor não se conectava
+                        corretamente com o código,
+                        mas fora isso, a utilização foi simples e tranquila.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="tituloHeader">Projetos Feitos</p>
+            
+            <div class="conteudoProjetos">
+
+
+                <a href="https://produtosatividade.great-site.net/produtos/?authuser=0" target="_blank" class="linkProjeto">
+                    <div class>
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <p>Cadastro de Produtos</p>
+                    </div>
+                </a>
+
+                <a href="https://avaliacoes.42web.io/avaliacao/?authuser=0" target="_blank" class="linkProjeto">
+                    <div class>
+                        <i class="fa-regular fa-face-meh"></i>
+                        <p>Avaliação de um Notebook</p>
+                    </div>
+                </a>
+
+                <a href="https://donadei1203.github.io/ToDoList/?authuser=0" target="_blank" class="linkProjeto">
+                    <div class>
+                        <i class="fa-solid fa-list-check"></i>
+                        <p>To Do List - localStorage</p>
+                    </div>
+                </a>
+
+                <a href="https://canva.link/xvn7gxdozeument" target="_blank" class="linkProjeto">
+                    <div class>
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <p>Requisições HTTP</p>
+                    </div>
+                </a>
+            
+            </div>
+
+        </main>
+
+        <footer>
+
+        </footer>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
